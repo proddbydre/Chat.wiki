@@ -10,19 +10,19 @@ Dopo l’avvenuta connessione al server, questo creerà un thread a cui il clien
 **REMOVE - ** rimuovi gruppo
 **EXIT - ** chiudi il programma
 
-## PROTOCOLLO GRUPPO—----------
+## PROTOCOLLO GRUPPO
 **RENAMEG - ** cambia nome gruppo
 
-## PROTOCOLLO GENERALE—-----------
+## PROTOCOLLO GENERALE
 **OK - ** conferma generale richiesta
 **KO - **  errore generale richiesta
 **BACK - ** torna indietro (o abbandona la chat)
 
-## PROTOCOLLO MENÙ SCRITTURA—-------
+## PROTOCOLLO MENÙ SCRITTURA
 **P - ** visualizza lista persone
 **G - ** visualizza lista gruppi
 **T - ** entra direttamenta in chat globale
 
-## PROTOCOLLO MENÙ LISTE—-------
+## PROTOCOLLO MENÙ LISTE
 Verrà inviato un messaggio equivalente a il numero nell’arraylist dove sono inseriti i gruppi/utenti
 
