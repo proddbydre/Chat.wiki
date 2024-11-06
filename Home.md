@@ -3,7 +3,6 @@
 Dopo l’avvenuta connessione al server, questo creerà un thread a cui il client si connetterà. Il server aspetterà quindi il nome scelto dal client.
 
 ## PROTOCOLLO DEL MENÙ
-
 **RENAME - ** cambia nome
 **TEXT - **  entra menu scrittura
 **ADD - ** crea gruppo
