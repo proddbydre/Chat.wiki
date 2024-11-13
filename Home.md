@@ -12,7 +12,7 @@
 
 Il server attende una richiesta dal client
 
-Il client invia `P` per visualizzare le persone connesse, `G` per i gruppi.<br />
+Il client invia `P-` per visualizzare le persone connesse, `G-` per i gruppi.<br />
 Il server risponde inviando uno per uno i nomi `<string>` delle persone/gruppi, e invia `;` per indicare non sono presenti altri gruppi/persone e il client non deve più attendere dati.<br />
 Il client attende dati `<string>` fino a che non riceve `;`
 
@@ -20,60 +20,60 @@ Il client attende dati `<string>` fino a che non riceve `;`
 ***
 
 
-Il client invia `SP <destinatario>; <messaggio>` per inviare al `<destinatario>` il `<messaggio>`.<br />
+Il client invia `SP- <destinatario>; <messaggio>` per inviare al `<destinatario>` il `<messaggio>`.<br />
 Il server risponde `OK` se l'invio è andato a buon fine, `KO` se c'è stato un problema e `NONE` se non è stato trovato il destinatario.
 
 
 ***
 
 
-Il client invia `SG <gruppo>; <messaggio>` per inviare al `<gruppo>` il `<messaggio>`.<br />
+Il client invia `SG- <gruppo>; <messaggio>` per inviare al `<gruppo>` il `<messaggio>`.<br />
 Il server risponde `OK` se l'invio è andato a buon fine, `KO` se c'è stato un problema e `NONE` se non è stato trovato il destinatario.
 
 ***
 
-Il client invia `ST <messaggio>` per inviare a tutti il messaggio.<br />
+Il client invia `ST- <messaggio>` per inviare a tutti il messaggio.<br />
 Il server risponde `OK` se l'invio è andato a buon fine, `KO` se c'è stato un problema.
 
 ***
 
-Il client invia `RENAME <nome>` per rinominarsi (vedi punto 3).<br />
+Il client invia `RENAME- <nome>` per rinominarsi (vedi punto 3).<br />
 Il server risponde `OK` se il nome il nome è stato cambiato con successo, `KO` se il nome è già preso.
 
 ***
 
-Il client invia `RENAMEG <nomeGruppo> <nuovoNome>` per rinominare il gruppo (`OK` esisteva, rinominato; `KO` non trovato o (vedi punto 3)).<br />
+Il client invia `RENAMEG- <nomeGruppo>; <nuovoNome>` per rinominare il gruppo (`OK` esisteva, rinominato; `KO` non trovato o (vedi punto 3)).<br />
 Il server risponde `OK` se il nome il nome è stato cambiato con successo, `KO` se il nome è già preso e `NONE` se il gruppo non viene trovato.
 
 ***
 
-Il client invia `ADD <nomeGruppo>` per creare un gruppo (vedi punto 3 per capire controllo fatto).<br />
+Il client invia `ADD- <nomeGruppo>` per creare un gruppo (vedi punto 3 per capire controllo fatto).<br />
 Il server risponde `OK` se il grupppo è stato creato con successo, `KO` se il gruppo esiste già.
 
 ***
 
-Il client invia `REMOVE <nomeGruppo>` per eliminare un gruppo e attende di sapere se il gruppo esiste o no (`OK` esisteva, eliminato; `KO` non trovato).<br />
+Il client invia `REMOVE- <nomeGruppo>` per eliminare un gruppo e attende di sapere se il gruppo esiste o no (`OK` esisteva, eliminato; `KO` non trovato).<br />
 Il server risponde `OK` se il nome il gruppo è stato rimosso con successo, `KO` se c'è un problema e `NONE` se il gruppo non viene trovato.
 
 ***
 
-Il client invia `VP <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
+Il client invia `VP- <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
 Il server risponde inviando una serie di messaggi terminante con `;`. Invia altrimenti `NONE` se il destinatario non viene trovato.<br />
 Il client attende messaggi `<string>` fino a che non riceve o `NONE`(verrebbe mandato solo questo) o `;`.
 
 ***
 
-Il client invia `VG <gruppo>` per vedere i messaggi scambiati con `<gruppo>`.<br />
+Il client invia `VG- <gruppo>` per vedere i messaggi scambiati con `<gruppo>`.<br />
 Il server risponde inviando una serie di messaggi terminante con `;`. invia altrimenti `NONE` se il destinatario non viene trovato.<br />
 Il client attende messaggi `<string>` fino a che non riceve o `NONE`(verrebbe mandato solo questo) o `;`.
 
 ***
 
-Il client invia `VT` per vedere i messaggi scambiati nella chat comune.<br />
+Il client invia `VT-` per vedere i messaggi scambiati nella chat comune.<br />
 Il server risponde inviando una serie di messaggi terminante con `;`.<br />
 Il client attende messaggi `<string>` fino a che non riceve `;`.
 
 ***
 
-Il client invia `EXIT` per chiudere la connessione.<br />
+Il client invia `EXIT-` per chiudere la connessione.<br />
 Il server chiude la connessione.
