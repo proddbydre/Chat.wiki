@@ -13,8 +13,8 @@
 Il server attende una richiesta dal client
 
 Il client invia `P-` per visualizzare le persone connesse, `G-` per i gruppi.<br />
-Il server risponde inviando uno per uno i nomi `<string>` delle persone/gruppi, e invia `;` per indicare non sono presenti altri gruppi/persone e il client non deve più attendere dati.<br />
-Il client attende dati `<string>` fino a che non riceve `;`
+Il server risponde inviando una stringa con tutti i nomi delle persone/gruppi separati da `;`.<br />
+Il client attende dati `<string>`.
 
 
 ***
