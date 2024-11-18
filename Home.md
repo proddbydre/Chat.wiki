@@ -58,7 +58,7 @@ Il server risponde `OK` se il nome il gruppo è stato rimosso con successo, `KO`
 ***
 
 Il client invia `VP- <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
-Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `§`. Invia altrimenti `KO` se c'è stato un problema<br />
+Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `§`.Invia `NONE` se non ci sono messaggi. Invia altrimenti `KO` se c'è stato un problema<br />
 Il client attende i messaggi `<string>` o `KO`.
 
 ***
