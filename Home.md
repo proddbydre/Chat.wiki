@@ -58,20 +58,14 @@ Il server risponde `OK` se il nome il gruppo è stato rimosso con successo, `KO`
 ***
 
 Il client invia `VP- <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
-Il server risponde inviando una serie di messaggi terminante con `;`. Invia altrimenti `NONE` se il destinatario non viene trovato.<br />
-Il client attende messaggi `<string>` fino a che non riceve o `NONE`(verrebbe mandato solo questo) o `;`.
+Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `§`. Invia altrimenti `KO` se c'è stato un problema<br />
+Il client attende i messaggi `<string>` o `KO`.
 
 ***
 
 Il client invia `VG- <gruppo>` per vedere i messaggi scambiati con `<gruppo>`.<br />
-Il server risponde inviando una serie di messaggi terminante con `;`. invia altrimenti `NONE` se il destinatario non viene trovato.<br />
-Il client attende messaggi `<string>` fino a che non riceve o `NONE`(verrebbe mandato solo questo) o `;`.
-
-***
-
-Il client invia `VT-` per vedere i messaggi scambiati nella chat comune.<br />
-Il server risponde inviando una serie di messaggi terminante con `;`.<br />
-Il client attende messaggi `<string>` fino a che non riceve `;`.
+Il server risponde inviando una stringa con tutti i messaggi del gruppo, separati da `§`. Invia altrimenti `KO` se c'è stato un problema<br />
+Il client attende i messaggi `<string>` o `KO`.
 
 ***
 
