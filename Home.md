@@ -13,7 +13,7 @@
 Il server attende una richiesta dal client
 
 Il client invia `P-` per visualizzare le persone connesse, `G-` per i gruppi.<br />
-Il server risponde inviando una stringa con tutti i nomi delle persone/gruppi separati da `;`.<br />
+Il server risponde inviando una stringa che inizia con `USERS:` con tutti i nomi delle persone/gruppi separati da `;`.<br />
 Il client attende dati `<string>`.
 
 
@@ -21,7 +21,7 @@ Il client attende dati `<string>`.
 
 
 Il client invia `SP- <destinatario>; <messaggio>` per inviare al `<destinatario>` il `<messaggio>`.<br />
-Il server risponde `OK` se l'invio è andato a buon fine, `KO` se c'è stato un problema e `NONE` se non è stato trovato il destinatario.
+Il server risponde `OK` se l'invio è andato a buon fine, e `NONE` se non è stato trovato il destinatario.
 
 
 ***
@@ -58,7 +58,7 @@ Il server risponde `OK` se il nome il gruppo è stato rimosso con successo, `KO`
 ***
 
 Il client invia `VP- <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
-Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `§`.Invia `NONE` se non ci sono messaggi. Invia altrimenti `KO` se c'è stato un problema<br />
+Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `\\|\\|\\|`.Invia `NONE` se non ci sono messaggi.<br />
 Il client attende i messaggi `<string>` o `KO`.
 
 ***
