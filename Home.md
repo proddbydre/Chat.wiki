@@ -33,13 +33,13 @@ Il server risponde `OK` se l'invio è andato a buon fine.
 ***
 
 Il client invia `VP- <destinatario>` per vedere i messaggi scambiati con `<destinatario>`.<br />
-Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `-++-`.Invia `NONE` se non ci sono messaggi.<br />
+Il server risponde inviando una stringa con tutti i messaggi della chat con il prefisso `CRON:`, separati da `-++-`.Invia `NONE` se non ci sono messaggi.<br />
 Il client attende i messaggi `<string>` o `NONE`.
 
 ***
 
 Il client invia `VT- ` per vedere i messaggi scambiati nella chat globale.<br />
-Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `-++-`. Invia `NONE` se non ci sono messaggi.<br />
+Il server risponde inviando una stringa con tutti i messaggi della chat con il prefisso `CRON:`, separati da `-++-`. Invia `NONE` se non ci sono messaggi.<br />
 Il client attende i messaggi `<string>` o `NONE`.
 
 ***
