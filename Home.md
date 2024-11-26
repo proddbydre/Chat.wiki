@@ -38,6 +38,12 @@ Il client attende i messaggi `<string>` o `NONE`.
 
 ***
 
+Il client invia `VT- ` per vedere i messaggi scambiati nella chat globale.<br />
+Il server risponde inviando una stringa con tutti i messaggi della chat, separati da `-++-`. Invia `NONE` se non ci sono messaggi.<br />
+Il client attende i messaggi `<string>` o `NONE`.
+
+***
+
 Il client invia `EXIT-` per chiudere la connessione.<br />
 Il server dovrà rispondere con un `OK` per conferma<br />
 Il server e il client chiudono la connessione.
